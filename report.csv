@@ -1,0 +1,4 @@
+Host,Port,Threat,Vulnerability,Severity,Summary
+192.168.0.101,80/tcp,High,OpenSSL Multiple Vulnerabilities (CVE-2022-0778),8.1,Remote DoS possible due to BN_mod_sqrt bug
+192.168.0.101,445/tcp,Critical,Samba Remote Code Execution (CVE-2021-44142),9.8,Heap overflow in VFS module leads to RCE
+192.168.0.101,22/tcp,Medium,Weak SSH Algorithms Enabled,5.3,Server accepts weak ciphers (arcfour)
